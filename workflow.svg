@@ -1,0 +1,142 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="224" viewBox="0 0 840 224" role="img" aria-labelledby="title description">
+  <title id="title">From apps to open source</title>
+  <desc id="description">Five connected cards show Android, React Native, Flutter, TypeScript and Taro, and open-source projects on GitHub.</desc>
+  <defs>
+    <linearGradient id="background" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#10182e"/>
+      <stop offset="1" stop-color="#0a1222"/>
+    </linearGradient>
+    <linearGradient id="card" x2="0" y2="1">
+      <stop stop-color="#202e47"/>
+      <stop offset="1" stop-color="#131f35"/>
+    </linearGradient>
+    <linearGradient id="signal" x1="24" x2="816" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#83eabb"/>
+      <stop offset=".28" stop-color="#84d9f5"/>
+      <stop offset=".55" stop-color="#9daaff"/>
+      <stop offset=".77" stop-color="#f7c58e"/>
+      <stop offset="1" stop-color="#f5a4ce"/>
+    </linearGradient>
+    <radialGradient id="ambient">
+      <stop stop-color="#4b70c2" stop-opacity=".24"/>
+      <stop offset="1" stop-color="#4b70c2" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M0 20V0H20" fill="none" stroke="#9db9ef" stroke-opacity=".07"/>
+    </pattern>
+    <clipPath id="panel">
+      <rect x="1" y="1" width="838" height="222" rx="15"/>
+    </clipPath>
+    <path id="track" pathLength="100" d="M24 186H163Q174 186 174 191V193Q174 198 185 198H325Q336 198 336 193V191Q336 186 347 186H487Q498 186 498 191V193Q498 198 509 198H649Q660 198 660 193V191Q660 186 671 186H816"/>
+    <style>
+      text {
+        font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+      }
+      .label {
+        fill: #f4f7ff;
+        font-size: 18px;
+        font-weight: 650;
+        letter-spacing: -.35px;
+      }
+      .detail {
+        fill: #c1cde3;
+        font-size: 14px;
+      }
+      .icon {
+        fill: none;
+        stroke: currentColor;
+        stroke-width: 1.65;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+      }
+      .pulse {
+        opacity: 0;
+        stroke-dasharray: 8 100;
+      }
+      @keyframes trace {
+        0% { opacity: 0; stroke-dashoffset: 8; }
+        5%, 50% { opacity: 1; }
+        58%, 100% { opacity: 0; stroke-dashoffset: -100; }
+      }
+      @media (prefers-reduced-motion: no-preference) {
+        .pulse { animation: trace 6.8s ease-in-out .2s infinite; }
+      }
+    </style>
+  </defs>
+
+  <rect x=".5" y=".5" width="839" height="223" rx="15.5" fill="url(#background)" stroke="#30425f"/>
+  <g clip-path="url(#panel)">
+    <ellipse cx="505" cy="49" rx="423" ry="160" fill="url(#ambient)"/>
+    <path d="M0 54H840V224H0Z" fill="url(#grid)"/>
+  </g>
+  <text x="24" y="38" font-size="24" font-weight="650" letter-spacing="-.55" fill="#f4f7ff">From apps to open source</text>
+  <path d="M24 50H816" stroke="#30425f"/>
+
+  <g fill="none" stroke-linecap="round">
+    <use href="#track" stroke="#3b4c6b" stroke-width="2"/>
+    <path d="M96 161V186M258 173V198M420 161V186M582 173V198M744 161V186" stroke="#516584" stroke-width="1.5"/>
+    <use href="#track" class="pulse" stroke="url(#signal)" stroke-width="7" stroke-opacity=".22"/>
+    <use href="#track" class="pulse" stroke="url(#signal)" stroke-width="2.2"/>
+  </g>
+  <g stroke="#111a30" stroke-width="1.5">
+    <circle cx="96" cy="186" r="3.5" fill="#83eabb"/>
+    <circle cx="258" cy="198" r="3.5" fill="#84d9f5"/>
+    <circle cx="420" cy="186" r="3.5" fill="#9daaff"/>
+    <circle cx="582" cy="198" r="3.5" fill="#f7c58e"/>
+    <circle cx="744" cy="186" r="3.5" fill="#f5a4ce"/>
+  </g>
+
+  <g transform="translate(24 62)" color="#83eabb">
+    <rect width="144" height="99" rx="12" fill="url(#card)" stroke="#435773"/>
+    <rect x="13" y="12" width="30" height="30" rx="8" fill="currentColor" fill-opacity=".14"/>
+    <g class="icon" transform="translate(19 18)">
+      <rect x="4" y="1.5" width="10" height="15" rx="2.4"/>
+      <path d="M7.5 4h3m-2 10h1"/>
+    </g>
+    <text x="13" y="65" class="label">Android</text>
+    <text x="13" y="85" class="detail">Native apps</text>
+  </g>
+
+  <g transform="translate(186 74)" color="#84d9f5">
+    <rect width="144" height="99" rx="12" fill="url(#card)" stroke="#435773"/>
+    <rect x="13" y="12" width="30" height="30" rx="8" fill="currentColor" fill-opacity=".14"/>
+    <g class="icon" transform="translate(19 18)">
+      <path d="M1 9 9 4l8 5-8 5-8-5Zm1 4 7 4 7-4"/>
+    </g>
+    <text x="13" y="65" class="label">React Native</text>
+    <text x="13" y="85" class="detail">Cross-platform</text>
+  </g>
+
+  <g transform="translate(348 62)" color="#9daaff">
+    <rect width="144" height="99" rx="12" fill="url(#card)" stroke="#435773"/>
+    <rect x="13" y="12" width="30" height="30" rx="8" fill="currentColor" fill-opacity=".14"/>
+    <g class="icon" transform="translate(19 18)">
+      <path d="M15.5 2.5 11 15.5 8 10l-5.5-3 13-4.5ZM8 10l7.5-7.5"/>
+    </g>
+    <text x="13" y="65" class="label">Flutter</text>
+    <text x="13" y="85" class="detail">Dart apps</text>
+  </g>
+
+  <g transform="translate(510 74)" color="#f7c58e">
+    <rect width="144" height="99" rx="12" fill="url(#card)" stroke="#435773"/>
+    <rect x="13" y="12" width="30" height="30" rx="8" fill="currentColor" fill-opacity=".14"/>
+    <g class="icon" transform="translate(19 18)">
+      <path d="m5.5 5-4 4 4 4m7-8 4 4-4 4M10 3.5l-2 11"/>
+    </g>
+    <text x="13" y="65" class="label">TypeScript</text>
+    <text x="13" y="85" class="detail">Taro apps</text>
+  </g>
+
+  <g transform="translate(672 62)" color="#f5a4ce">
+    <rect width="144" height="99" rx="12" fill="url(#card)" stroke="#435773"/>
+    <rect x="13" y="12" width="30" height="30" rx="8" fill="currentColor" fill-opacity=".14"/>
+    <g class="icon" transform="translate(19 18)">
+      <path d="M4.5 6v6m0-1h4A4.5 4.5 0 0 0 13 6.5"/>
+      <circle cx="4.5" cy="4" r="2"/>
+      <circle cx="4.5" cy="14" r="2"/>
+      <circle cx="13" cy="4.5" r="2"/>
+    </g>
+    <text x="13" y="65" class="label">Open source</text>
+    <text x="13" y="85" class="detail">GitHub projects</text>
+  </g>
+</svg>
